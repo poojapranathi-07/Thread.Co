@@ -1,0 +1,34 @@
+span {
+    color: blueviolet;
+}
+
+h3 {
+    color: aqua;
+}
+
+a,li {
+    color: brown;
+}
+
+.hello{
+    color: blue;
+}
+
+#nihaal{
+    color: pink;
+    background-color: aliceblue;
+}
+h1{
+    color: burlywood;
+}
+#bhavya{
+    color: darkmagenta;
+}
+
+.rakhi{
+    color: cadetblue;
+}
+
+/* *{
+    color: orange;
+} */
